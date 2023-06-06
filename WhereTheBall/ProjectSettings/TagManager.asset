@@ -41,3 +41,12 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Background
+    uniqueID: 2748134429
+    locked: 0
+  - name: Ball
+    uniqueID: 2572331917
+    locked: 0
+  - name: Cup
+    uniqueID: 394967225
+    locked: 0

@@ -4,14 +4,14 @@ using UnityEngine;
 
 public class LanguageChanger : MonoBehaviour
 {
-    string language;
+    static string language = "English";
     public GameObject[] EnglishTexts;
     public GameObject[] RussianTexts;
     public GameObject[] PortugueseTexts;
     // Start is called before the first frame update
     void Start()
     {
-        language = "English";
+
     }
 
     // Update is called once per frame
